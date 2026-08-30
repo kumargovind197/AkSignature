@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "AirFlex Runner",
+    "price": 1000,
+    "image": "/products/cap2.jpeg",
+    "description": "Lightweight running sneakers designed for speed and comfort. Breathable mesh and durable sole."
+  },
+  {
+    "id": 2,
+    "name": "Urban Street Pro",
+    "price": 1000,
+    "image": "/products/cap3.jpeg",
+    "description": "Minimalist sneakers for everyday wear. Premium leather with a modern urban look."
+  },
+  {
+    "id": 3,
+    "name": "Classic Court 90s",
+    "price": 1000,
+    "image": "/products/cap4.jpeg",
+    "description": "Retro-inspired sneakers with a tennis court vibe. Perfect balance between comfort and style."
+  },
+  {
+    "id": 4,
+    "name": "Volt Edge",
+    "price": 1000,
+    "image": "/products/cap5.jpeg",
+    "description": "Performance sneakers with bold details. Responsive cushioning for all-day energy."
+  },
+  {
+    "id": 5,
+    "name": "Zenith Flow",
+    "price": 1000,
+    "image": "/products/cap6.jpeg",
+    "description": "Premium lifestyle sneakers blending high-quality knit material and futuristic design."
+  },
+  {
+    "id": 6,
+    "name": "Street Vibe Low",
+    "price": 1000,
+    "image": "/products/cap7.jpeg",
+    "description": "Casual low-top sneakers with a timeless silhouette. Built for versatility and comfort."
+  },
+  {
+    "id": 7,
+    "name": "Nova Horizon",
+    "price": 1000,
+    "image": "/products/cap8.jpeg",
+    "description": "High-top sneakers crafted with suede and mesh. Perfect mix of streetwear and performance."
+  },
+  {
+    "id": 8,
+    "name": "Pulse React",
+    "price": 1000,
+    "image": "/products/cap9.jpeg",
+    "description": "Dynamic sneakers with responsive cushioning. Designed for training and everyday comfort."
+  },
+  {
+    "id": 9,
+    "name": "Core Street Retro",
+    "price": 1000,
+    "image": "/products/cap10.jpeg",
+    "description": "Old-school sneakers inspired by 80s basketball. Durable construction with vintage vibes."
+  },
+  {
+    "id": 10,
+    "name": "AeroFlex Lite",
+    "price": 2150,
+    "image": "/products/t1.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 11,
+    "name": "AeroFlex Lite",
+    "price": 2150,
+    "image": "/products/t2.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 12,
+    "name": "AeroFlex Lite",
+    "price": 2150,
+    "image": "/products/t3.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 13,
+    "name": "AeroFlex Lite",
+    "price": 2150,
+    "image": "/products/t4.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 14,
+    "name": "AeroFlex Lite",
+    "price": 2150,
+    "image": "/products/t5.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 15,
+    "name": "AeroFlex Lite",
+    "price": 1650,
+    "image": "/products/ts1.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  },
+  {
+    "id": 16,
+    "name": "AeroFlex Lite",
+    "price": 1650,
+    "image": "/products/ts2.jpeg",
+    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design."
+  }
+]
