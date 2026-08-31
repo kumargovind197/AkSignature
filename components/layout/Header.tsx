@@ -58,7 +58,7 @@ export default function Header() {
               href="/"
               aria-label="BloomShop Home"
             >
-              AK<span className="text-primary">SIGNATURE</span>
+              KA <span className="text-primary">SIGNATURE</span>
             </Link>
 
             <nav
