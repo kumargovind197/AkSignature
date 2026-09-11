@@ -12,9 +12,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AK SIGNATURE",
+  title: "KA SIGNATURE",
   description:
-    "Discover a wide selection of trendy clothes, Caps and accessories on AK SIGNATURE. Enjoy fast delivery and free returns. Shop now!",
+    "Discover a wide selection of trendy clothes, Caps and accessories on KA SIGNATURE. Enjoy fast delivery and free returns. Shop now!",
 };
 
 export default function RootLayout({

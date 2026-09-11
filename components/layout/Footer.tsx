@@ -117,7 +117,7 @@ export default function Footer() {
                 href="/"
                 aria-label="BloomShop Home"
               >
-                AK<span className="text-primary">SIGNATURE</span>
+                KA<span className="text-primary">SIGNATURE</span>
               </Link>
               <p className="text-muted-foreground mb-6 max-w-sm">
                 Discover unique products that inspire your lifestyle. Quality
@@ -131,7 +131,7 @@ export default function Footer() {
                 </div>
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Phone className="h-4 w-4 text-primary" />
-                  <span>+92 360086555</span>
+                  <span>+92 3360086555</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Mail className="h-4 w-4 text-primary" />
@@ -148,7 +148,7 @@ export default function Footer() {
                     asChild
                     className="h-10 w-10 rounded-full bg-muted hover:bg-primary hover:text-primary-foreground transition-colors"
                   >
-                    <Link href={href} aria-label={label}>
+                    <Link href={href="https://www.instagram.com/ka_signature_?igsh=d24zbG1vdXRrdXg2"} aria-label={label}>
                       <Icon className="h-4 w-4" />
                     </Link>
                   </Button>
@@ -186,7 +186,7 @@ export default function Footer() {
         <div className="py-6 flex flex-col md:flex-row justify-between items-center gap-4">
           <div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span>© 2026 AK SIGNATURE™. Made with</span>
+              <span>© 2026 KA SIGNATURE™. Made with</span>
               <Heart className="h-4 w-4 text-red-500 fill-current" />
               <span>All Rights Reserved.</span>
               <br />
